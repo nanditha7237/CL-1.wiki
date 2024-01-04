@@ -1,6 +1,6 @@
 # SECURITY TOOLS :
   
-# 1) SOCIAL ENGINEERING TOOLKIT (SET)
+1) SOCIAL ENGINEERING TOOLKIT (SET)
 
 - The **Social Engineering Toolkit (SET)** is an open-source tool for social engineering attacks.
 - It's part of the trusted set of tools used by **ethical hackers** and **penetration testers** to simulate real-world social engineering attacks and assess the security awareness of an organization.
