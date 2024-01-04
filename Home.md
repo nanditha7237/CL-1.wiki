@@ -159,13 +159,3 @@
 ### 35) PIPAL
 - **Pipal** gives us the stats and the information to help us analyse the passwords. 
 ![image](https://github.com/NANDITHA90/CYBER-LAB-1/assets/85455463/37489f46-014a-47d0-82df-fe5ff54200e1)
-
-### 36) CHERRYTREE
-- **CherryTree** is a hierarchical note-taking application that is available for Linux, Windows, and macOS. 
-
-![image](https://github.com/NANDITHA90/CYBER-LAB-1/assets/85455463/414f2e01-70df-4abc-abf4-fbd582baa633)
-
-### 37) CUTYCAPT
-- CutyCapt is a command-line utility that allows capturing screenshots of web pages. 
-
-![image](https://github.com/NANDITHA90/CYBER-LAB-1/assets/85455463/9e236c30-673f-4cb5-8e28-ba4fedb259ef)
